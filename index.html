@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Patricia Woods Realtor — immersive AI-first real estate platform for the SF Bay Area."
+    />
+    <meta name="theme-color" content="#090f1f" />
+    <title>Patricia Woods Realtor | AI Immersive Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <header class="site-header glass">
+      <div>
+        <p class="overline">Patricia Woods Realtor® · DRE #01902684</p>
+        <h1>The Future of Real Estate, Live in Your Browser</h1>
+        <p>
+          An AI-native Bay Area real estate command center powered by Oracle 26AI,
+          vector search, voice interfaces, immersive web graphics, and cross-cloud
+          automation.
+        </p>
+        <div class="actions">
+          <button id="speak-btn">🎙 Start Voice Concierge</button>
+          <button id="tour-btn" class="ghost">🪐 Launch Immersive Tour Mode</button>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>Mission Control</h2>
+        <ul>
+          <li>Oracle 26AI JSON Duality + AI Vector Datatype</li>
+          <li>WebGPU / WebGL2 / WebAudio / WebXR</li>
+          <li>AuraSign™ ESP32-S3 smart signage network</li>
+          <li>Sphere-inspired cinematic client journey</li>
+        </ul>
+      </aside>
+    </header>
+
+    <main>
+      <section class="section glass">
+        <h2>Interactive API Capability Scan</h2>
+        <p>
+          This dashboard checks modern browser APIs and adapts experiences for each
+          client device.
+        </p>
+        <div id="api-grid" class="grid"></div>
+      </section>
+
+      <section class="section split glass">
+        <div>
+          <h2>ARIA Agent + Speech Interface</h2>
+          <p>
+            Conversational property search with speech recognition, synthesis, and
+            AI-assisted query planning for Bay Area homes.
+          </p>
+          <label for="voice-output">Agent output</label>
+          <textarea id="voice-output" rows="4" readonly></textarea>
+          <div class="actions">
+            <button id="read-summary">🔊 Read SF Market Summary</button>
+            <button id="vibrate" class="ghost">📳 Haptic Confirm</button>
+          </div>
+        </div>
+        <div>
+          <h3>Featured Video Avatar</h3>
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+              title="Patricia Woods AI Experience"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <button id="share-btn" class="ghost full">📤 Share this Experience</button>
+        </div>
+      </section>
+
+      <section class="section glass">
+        <h2>Oracle 26AI + Cross-Cloud Architecture</h2>
+        <div class="timeline">
+          <article>
+            <h3>Data Core</h3>
+            <p>
+              Oracle Database 26AI on Windows Server 2025 Datacenter with JSON
+              Relational Duality for client profiles, documents, and transaction
+              lifecycle.
+            </p>
+          </article>
+          <article>
+            <h3>Search Intelligence</h3>
+            <p>
+              AI Vector Search for natural language home matching, neighborhood
+              semantics, and intent-aware recommendations.
+            </p>
+          </article>
+          <article>
+            <h3>Marketing Automation</h3>
+            <p>
+              Azure + AWS + Google Cloud pipelines for campaign analytics, lead scoring,
+              listing syndication, and real-time reporting.
+            </p>
+          </article>
+          <article>
+            <h3>Immersive Operations</h3>
+            <p>
+              Dockerized AI agents, NVIDIA Omniverse/Blender simulations, WebXR tours,
+              and AuraSign™ holographic signage control plane.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section glass">
+        <h2>AuraSign™ Smart Listing Sign Network</h2>
+        <p>
+          Solar-powered ESP32-S3 AI camera signpost concept with QR, LEDs, interactive
+          transparent display, and voice-activated buyer engagement funnel.
+        </p>
+        <div class="badge-row">
+          <span>ESP32-S3 AI Cam</span>
+          <span>Dual-sided holographic display</span>
+          <span>Solar + rechargeable battery</span>
+          <span>Lead capture via QR + voice</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>
+        Patricia Woods Realtor® · SF Bay Area · Links: Realtor.com, Zillow, Homes.com,
+        Realty ONE Group Today.
+      </small>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
