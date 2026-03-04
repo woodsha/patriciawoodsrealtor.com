@@ -1,0 +1,10 @@
+{
+  "name": "Patricia Woods Realtor AI Platform",
+  "short_name": "PWR AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050914",
+  "theme_color": "#090f1f",
+  "description": "Immersive AI real estate experience for Patricia Woods Realtor.",
+  "icons": []
+}
